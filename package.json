@@ -1,0 +1,10 @@
+{
+  "name": "whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot para conectar WhatsApp",
+  "main": "index.js",
+  "dependencies": {
+    "@adiwajshing/baileys": "^6.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
